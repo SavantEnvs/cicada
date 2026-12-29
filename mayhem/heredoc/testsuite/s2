@@ -1,0 +1,3 @@
+cat <<-"END" | wc
+	body
+	END

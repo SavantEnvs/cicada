@@ -1,0 +1,9 @@
+project: savantenvs/cicada
+target: locust
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/locust/testsuite
+cmds:
+  - cmd: /mayhem/locust
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/cicada
+target: parse-line
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse-line/testsuite
+cmds:
+  - cmd: /mayhem/parse_line
+    libfuzzer: true
+    timeout: 5

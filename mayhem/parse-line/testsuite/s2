@@ -1,0 +1,1 @@
+ls -l > out.txt 2>&1 && cat < in | grep "a b" ; echo $(date) ${HOME}/x*

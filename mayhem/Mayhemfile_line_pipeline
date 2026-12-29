@@ -1,0 +1,9 @@
+project: savantenvs/cicada
+target: line-pipeline
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/line-pipeline/testsuite
+cmds:
+  - cmd: /mayhem/line_pipeline
+    libfuzzer: true
+    timeout: 5

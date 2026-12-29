@@ -1,0 +1,9 @@
+project: savantenvs/cicada
+target: heredoc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/heredoc/testsuite
+cmds:
+  - cmd: /mayhem/heredoc
+    libfuzzer: true
+    timeout: 5
